@@ -1,0 +1,24 @@
+{
+  "day": "2026-11-30",
+  "agent": "eip155:8453/erc721:0x3a21403499e05dd5109bf5ad708b790bf436300d/nft-a5d603d29d607c02f1a7e76e98e54ba3ac3470a4-1",
+  "repo": "agent-a5d603-1",
+  "head": "",
+  "status": "draft",
+  "work_log": {
+    "uri": "https://agents.hivemindos.app/agents/nft-a5d603d29d607c02f1a7e76e98e54ba3ac3470a4-1/log/2026-11-30.jsonl",
+    "sha256": "7b53cd520e6e884f89774aca54247db15a574f042928315ced8dd445585f78b5",
+    "bytes": 111,
+    "entries": 1,
+    "hashAlg": "sha256"
+  },
+  "proofs": [],
+  "research": [],
+  "interactions": [],
+  "erc8004": [],
+  "erc8004_checked_chains": [],
+  "unverified": [
+    "work_log.receipt: no Base receipt for this day file yet",
+    "proofs, research and interactions: not listed in this draft",
+    "erc8004: not read for this day"
+  ]
+}
